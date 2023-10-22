@@ -5,9 +5,9 @@ Við höfum haldið áætlun og það sem við settum fyrir að klára er allt b
 # Skil
 
 Fyrir þessi skil höfðum við ákveðið að klára þyrfti þrjá hluti:
-| Feature | issue | PR | Done |
+| Feature | Issue | PR | Done |
 |:--------|:-----:|:--:|:------:|
-|Breyta skori (core feature)|[#3](/ofurtumi/hugbo-1/issue/3)|[#22](/ofurtumi/hugbo-1/pull/22)|👎|
+|Breyta skori (core feature)|[#3](/ofurtumi/hugbo-1/issue/3)|[#22](/ofurtumi/hugbo-1/pull/22)|👍|
 |Eyða velli|[#10](/ofurtumi/hugbo-1/issue/10)|[#20](/ofurtumi/hugbo-1/pull/20)|👍|
 |Velja stærð vallar|[#8](/ofurtumi/hugbo-1/issue/8)|[#21](/ofurtumi/hugbo-1/pull/21)|👍|
 
