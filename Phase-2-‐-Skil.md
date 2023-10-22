@@ -1,5 +1,9 @@
 # Project status
 
+Við höfum haldið áætlun og það sem við settum fyrir að klára er allt búið eða á lokametrunum. Einu hindranirnar sem urðu í vegi fyrir okkur voru að keyra upp verkefnið á sumum tölvum. Þetta vandamál var samt leyst nógu snemma til að hægt væri að vinna í verkefninu og halda áætlun.
+
+# Skil
+
 Fyrir þessi skil höfðum við ákveðið að klára þyrfti þrjá hluti:
 | Feature | issue | PR | Done |
 |:--------|:-----:|:--:|:------:|
