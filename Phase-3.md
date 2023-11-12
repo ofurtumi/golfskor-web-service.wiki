@@ -14,6 +14,8 @@ Fyrir þessi skil vorum við með þrjá hluti til þess að klára en kláruðu
 | Par vallar | #6 | #32 | [x] |
 | BCrypt | #12 | #33 | [x] |
 
+Skoða hring var klárað fyrr en var sammþykkt hvernig við vildum sýna það í þessari viku.
+
 # Skoða hring
 ---
 Eftir að leikmaður spilar hring þá getur hann opnað hringinn og séð skor sitt á hringnum.
