@@ -10,9 +10,9 @@ Fyrir þessi skil vorum við með þrjá hluti til þess að klára en kláruðu
 | Feature | Issue | PR | Done |
 |---------|-------|----|------|
 | Skoða hring| #4 |  | [x] |
-| Forgjöf | #5 | #36 | - [x] |
-| Par vallar | #6 | #32 | - [x] |
-| BCrypt | #12 | #33 | - [x] |
+| Forgjöf | #5 | #36 | [x] |
+| Par vallar | #6 | #32 | [x] |
+| BCrypt | #12 | #33 | [x] |
 
 # Skoða hring
 ---
