@@ -1,1 +1,2 @@
-Welcome to the hugbo-1 wiki!
+# Velkomin í Golfskor dokkið
+> Hér er að finna yfirliti yfir skil
